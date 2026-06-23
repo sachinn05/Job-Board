@@ -1,0 +1,13 @@
+.saved-page { min-height: calc(100vh - 64px); background: #f8fafc; }
+.saved-header { background: #0f172a; padding: 32px 40px; }
+.saved-header h1 { color: white; font-size: 26px; font-weight: 800; margin: 0 0 6px; }
+.saved-header p { color: #64748b; font-size: 14px; margin: 0; }
+
+.saved-body { padding: 28px 40px; max-width: 1200px; margin: 0 auto; }
+
+.saved-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+
+.empty { display: flex; flex-direction: column; align-items: center; padding: 80px 20px; gap: 12px; color: #94a3b8; text-align: center; }
+.empty span { font-size: 56px; }
+.empty h2 { font-size: 20px; color: #475569; margin: 0; }
+.empty p { font-size: 15px; margin: 0; }
