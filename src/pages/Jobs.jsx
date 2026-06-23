@@ -31,6 +31,7 @@ export default function Jobs({ savedJobs, onSave }) {
   useEffect(() => {
     const q = searchParams.get("q");
     if (q) { setQuery(q); fetchJobs(q); }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const handleSearch = (e) => {
